@@ -21048,6 +21048,7 @@
       "ConnectedAccountProviders": {
         "type": "string",
         "enum": [
+          "battlenet",
           "bluesky",
           "bungie",
           "ebay",
@@ -21057,9 +21058,11 @@
           "instagram",
           "letterboxd",
           "mastodon",
+          "leagueoflegends",
           "paypal",
           "playstation",
           "reddit",
+          "riotgames",
           "roblox",
           "skype",
           "spotify",
@@ -21075,6 +21078,10 @@
           "name": "ConnectedAccountProviders",
           "modelAsString": false,
           "values": [
+            {
+              "value": "battlenet",
+              "name": "Battlenet"
+            },
             {
               "value": "bluesky",
               "name": "Bluesky"
@@ -21112,6 +21119,10 @@
               "name": "Mastodon"
             },
             {
+              "value": "leagueoflegends",
+              "name": "Leagueoflegends"
+            },
+            {
               "value": "paypal",
               "name": "Paypal"
             },
@@ -21122,6 +21133,10 @@
             {
               "value": "reddit",
               "name": "Reddit"
+            },
+            {
+              "value": "riotgames",
+              "name": "Riotgames"
             },
             {
               "value": "roblox",
@@ -61798,13 +61813,30 @@
       ]
     },
     "ConnectedAccountProvidersOneOf1": {
+      "title": "BATTLENET",
+      "enum": [
+        "battlenet"
+      ],
+      "x-client-original-const": "battlenet",
+      "x-ms-enum": {
+        "name": "ConnectedAccountProvidersOneOf1",
+        "modelAsString": false,
+        "values": [
+          {
+            "value": "battlenet",
+            "name": "Battlenet"
+          }
+        ]
+      }
+    },
+    "ConnectedAccountProvidersOneOf2": {
       "title": "BLUESKY",
       "enum": [
         "bluesky"
       ],
       "x-client-original-const": "bluesky",
       "x-ms-enum": {
-        "name": "ConnectedAccountProvidersOneOf1",
+        "name": "ConnectedAccountProvidersOneOf2",
         "modelAsString": false,
         "values": [
           {
@@ -61814,14 +61846,14 @@
         ]
       }
     },
-    "ConnectedAccountProvidersOneOf2": {
+    "ConnectedAccountProvidersOneOf3": {
       "title": "BUNGIE",
       "enum": [
         "bungie"
       ],
       "x-client-original-const": "bungie",
       "x-ms-enum": {
-        "name": "ConnectedAccountProvidersOneOf2",
+        "name": "ConnectedAccountProvidersOneOf3",
         "modelAsString": false,
         "values": [
           {
@@ -61831,14 +61863,14 @@
         ]
       }
     },
-    "ConnectedAccountProvidersOneOf3": {
+    "ConnectedAccountProvidersOneOf4": {
       "title": "EBAY",
       "enum": [
         "ebay"
       ],
       "x-client-original-const": "ebay",
       "x-ms-enum": {
-        "name": "ConnectedAccountProvidersOneOf3",
+        "name": "ConnectedAccountProvidersOneOf4",
         "modelAsString": false,
         "values": [
           {
@@ -61848,14 +61880,14 @@
         ]
       }
     },
-    "ConnectedAccountProvidersOneOf4": {
+    "ConnectedAccountProvidersOneOf5": {
       "title": "EPIC_GAMES",
       "enum": [
         "epicgames"
       ],
       "x-client-original-const": "epicgames",
       "x-ms-enum": {
-        "name": "ConnectedAccountProvidersOneOf4",
+        "name": "ConnectedAccountProvidersOneOf5",
         "modelAsString": false,
         "values": [
           {
@@ -61865,14 +61897,14 @@
         ]
       }
     },
-    "ConnectedAccountProvidersOneOf5": {
+    "ConnectedAccountProvidersOneOf6": {
       "title": "FACEBOOK",
       "enum": [
         "facebook"
       ],
       "x-client-original-const": "facebook",
       "x-ms-enum": {
-        "name": "ConnectedAccountProvidersOneOf5",
+        "name": "ConnectedAccountProvidersOneOf6",
         "modelAsString": false,
         "values": [
           {
@@ -61882,14 +61914,14 @@
         ]
       }
     },
-    "ConnectedAccountProvidersOneOf6": {
+    "ConnectedAccountProvidersOneOf7": {
       "title": "GITHUB",
       "enum": [
         "github"
       ],
       "x-client-original-const": "github",
       "x-ms-enum": {
-        "name": "ConnectedAccountProvidersOneOf6",
+        "name": "ConnectedAccountProvidersOneOf7",
         "modelAsString": false,
         "values": [
           {
@@ -61899,14 +61931,14 @@
         ]
       }
     },
-    "ConnectedAccountProvidersOneOf7": {
+    "ConnectedAccountProvidersOneOf8": {
       "title": "INSTAGRAM",
       "enum": [
         "instagram"
       ],
       "x-client-original-const": "instagram",
       "x-ms-enum": {
-        "name": "ConnectedAccountProvidersOneOf7",
+        "name": "ConnectedAccountProvidersOneOf8",
         "modelAsString": false,
         "values": [
           {
@@ -61916,14 +61948,14 @@
         ]
       }
     },
-    "ConnectedAccountProvidersOneOf8": {
+    "ConnectedAccountProvidersOneOf9": {
       "title": "LETTERBOXD",
       "enum": [
         "letterboxd"
       ],
       "x-client-original-const": "letterboxd",
       "x-ms-enum": {
-        "name": "ConnectedAccountProvidersOneOf8",
+        "name": "ConnectedAccountProvidersOneOf9",
         "modelAsString": false,
         "values": [
           {
@@ -61933,14 +61965,14 @@
         ]
       }
     },
-    "ConnectedAccountProvidersOneOf9": {
+    "ConnectedAccountProvidersOneOf10": {
       "title": "MASTODON",
       "enum": [
         "mastodon"
       ],
       "x-client-original-const": "mastodon",
       "x-ms-enum": {
-        "name": "ConnectedAccountProvidersOneOf9",
+        "name": "ConnectedAccountProvidersOneOf10",
         "modelAsString": false,
         "values": [
           {
@@ -61950,14 +61982,31 @@
         ]
       }
     },
-    "ConnectedAccountProvidersOneOf10": {
+    "ConnectedAccountProvidersOneOf11": {
+      "title": "LEAGUE_OF_LEGENDS",
+      "enum": [
+        "leagueoflegends"
+      ],
+      "x-client-original-const": "leagueoflegends",
+      "x-ms-enum": {
+        "name": "ConnectedAccountProvidersOneOf11",
+        "modelAsString": false,
+        "values": [
+          {
+            "value": "leagueoflegends",
+            "name": "Leagueoflegends"
+          }
+        ]
+      }
+    },
+    "ConnectedAccountProvidersOneOf12": {
       "title": "PAYPAL",
       "enum": [
         "paypal"
       ],
       "x-client-original-const": "paypal",
       "x-ms-enum": {
-        "name": "ConnectedAccountProvidersOneOf10",
+        "name": "ConnectedAccountProvidersOneOf12",
         "modelAsString": false,
         "values": [
           {
@@ -61967,14 +62016,14 @@
         ]
       }
     },
-    "ConnectedAccountProvidersOneOf11": {
+    "ConnectedAccountProvidersOneOf13": {
       "title": "PLAYSTATION",
       "enum": [
         "playstation"
       ],
       "x-client-original-const": "playstation",
       "x-ms-enum": {
-        "name": "ConnectedAccountProvidersOneOf11",
+        "name": "ConnectedAccountProvidersOneOf13",
         "modelAsString": false,
         "values": [
           {
@@ -61984,14 +62033,14 @@
         ]
       }
     },
-    "ConnectedAccountProvidersOneOf12": {
+    "ConnectedAccountProvidersOneOf14": {
       "title": "REDDIT",
       "enum": [
         "reddit"
       ],
       "x-client-original-const": "reddit",
       "x-ms-enum": {
-        "name": "ConnectedAccountProvidersOneOf12",
+        "name": "ConnectedAccountProvidersOneOf14",
         "modelAsString": false,
         "values": [
           {
@@ -62001,14 +62050,31 @@
         ]
       }
     },
-    "ConnectedAccountProvidersOneOf13": {
+    "ConnectedAccountProvidersOneOf15": {
+      "title": "RIOT_GAMES",
+      "enum": [
+        "riotgames"
+      ],
+      "x-client-original-const": "riotgames",
+      "x-ms-enum": {
+        "name": "ConnectedAccountProvidersOneOf15",
+        "modelAsString": false,
+        "values": [
+          {
+            "value": "riotgames",
+            "name": "Riotgames"
+          }
+        ]
+      }
+    },
+    "ConnectedAccountProvidersOneOf16": {
       "title": "ROBLOX",
       "enum": [
         "roblox"
       ],
       "x-client-original-const": "roblox",
       "x-ms-enum": {
-        "name": "ConnectedAccountProvidersOneOf13",
+        "name": "ConnectedAccountProvidersOneOf16",
         "modelAsString": false,
         "values": [
           {
@@ -62018,14 +62084,14 @@
         ]
       }
     },
-    "ConnectedAccountProvidersOneOf14": {
+    "ConnectedAccountProvidersOneOf17": {
       "title": "SKYPE",
       "enum": [
         "skype"
       ],
       "x-client-original-const": "skype",
       "x-ms-enum": {
-        "name": "ConnectedAccountProvidersOneOf14",
+        "name": "ConnectedAccountProvidersOneOf17",
         "modelAsString": false,
         "values": [
           {
@@ -62035,14 +62101,14 @@
         ]
       }
     },
-    "ConnectedAccountProvidersOneOf15": {
+    "ConnectedAccountProvidersOneOf18": {
       "title": "SPOTIFY",
       "enum": [
         "spotify"
       ],
       "x-client-original-const": "spotify",
       "x-ms-enum": {
-        "name": "ConnectedAccountProvidersOneOf15",
+        "name": "ConnectedAccountProvidersOneOf18",
         "modelAsString": false,
         "values": [
           {
@@ -62052,14 +62118,14 @@
         ]
       }
     },
-    "ConnectedAccountProvidersOneOf16": {
+    "ConnectedAccountProvidersOneOf19": {
       "title": "STEAM",
       "enum": [
         "steam"
       ],
       "x-client-original-const": "steam",
       "x-ms-enum": {
-        "name": "ConnectedAccountProvidersOneOf16",
+        "name": "ConnectedAccountProvidersOneOf19",
         "modelAsString": false,
         "values": [
           {
@@ -62069,14 +62135,14 @@
         ]
       }
     },
-    "ConnectedAccountProvidersOneOf17": {
+    "ConnectedAccountProvidersOneOf20": {
       "title": "TIKTOK",
       "enum": [
         "tiktok"
       ],
       "x-client-original-const": "tiktok",
       "x-ms-enum": {
-        "name": "ConnectedAccountProvidersOneOf17",
+        "name": "ConnectedAccountProvidersOneOf20",
         "modelAsString": false,
         "values": [
           {
@@ -62086,14 +62152,14 @@
         ]
       }
     },
-    "ConnectedAccountProvidersOneOf18": {
+    "ConnectedAccountProvidersOneOf21": {
       "title": "TWITCH",
       "enum": [
         "twitch"
       ],
       "x-client-original-const": "twitch",
       "x-ms-enum": {
-        "name": "ConnectedAccountProvidersOneOf18",
+        "name": "ConnectedAccountProvidersOneOf21",
         "modelAsString": false,
         "values": [
           {
@@ -62103,14 +62169,14 @@
         ]
       }
     },
-    "ConnectedAccountProvidersOneOf19": {
+    "ConnectedAccountProvidersOneOf22": {
       "title": "TWITTER",
       "enum": [
         "twitter"
       ],
       "x-client-original-const": "twitter",
       "x-ms-enum": {
-        "name": "ConnectedAccountProvidersOneOf19",
+        "name": "ConnectedAccountProvidersOneOf22",
         "modelAsString": false,
         "values": [
           {
@@ -62120,14 +62186,14 @@
         ]
       }
     },
-    "ConnectedAccountProvidersOneOf20": {
+    "ConnectedAccountProvidersOneOf23": {
       "title": "XBOX",
       "enum": [
         "xbox"
       ],
       "x-client-original-const": "xbox",
       "x-ms-enum": {
-        "name": "ConnectedAccountProvidersOneOf20",
+        "name": "ConnectedAccountProvidersOneOf23",
         "modelAsString": false,
         "values": [
           {
@@ -62137,14 +62203,14 @@
         ]
       }
     },
-    "ConnectedAccountProvidersOneOf21": {
+    "ConnectedAccountProvidersOneOf24": {
       "title": "YOUTUBE",
       "enum": [
         "youtube"
       ],
       "x-client-original-const": "youtube",
       "x-ms-enum": {
-        "name": "ConnectedAccountProvidersOneOf21",
+        "name": "ConnectedAccountProvidersOneOf24",
         "modelAsString": false,
         "values": [
           {
@@ -62154,14 +62220,14 @@
         ]
       }
     },
-    "ConnectedAccountProvidersOneOf22": {
+    "ConnectedAccountProvidersOneOf25": {
       "title": "DOMAIN",
       "enum": [
         "domain"
       ],
       "x-client-original-const": "domain",
       "x-ms-enum": {
-        "name": "ConnectedAccountProvidersOneOf22",
+        "name": "ConnectedAccountProvidersOneOf25",
         "modelAsString": false,
         "values": [
           {

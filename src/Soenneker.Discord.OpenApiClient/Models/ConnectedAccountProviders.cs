@@ -8,6 +8,10 @@ namespace Soenneker.Discord.OpenApiClient.Models
     public enum ConnectedAccountProviders
     #pragma warning restore CS1591
     {
+        [EnumMember(Value = "battlenet")]
+        #pragma warning disable CS1591
+        Battlenet,
+        #pragma warning restore CS1591
         [EnumMember(Value = "bluesky")]
         #pragma warning disable CS1591
         Bluesky,
@@ -44,6 +48,10 @@ namespace Soenneker.Discord.OpenApiClient.Models
         #pragma warning disable CS1591
         Mastodon,
         #pragma warning restore CS1591
+        [EnumMember(Value = "leagueoflegends")]
+        #pragma warning disable CS1591
+        Leagueoflegends,
+        #pragma warning restore CS1591
         [EnumMember(Value = "paypal")]
         #pragma warning disable CS1591
         Paypal,
@@ -55,6 +63,10 @@ namespace Soenneker.Discord.OpenApiClient.Models
         [EnumMember(Value = "reddit")]
         #pragma warning disable CS1591
         Reddit,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "riotgames")]
+        #pragma warning disable CS1591
+        Riotgames,
         #pragma warning restore CS1591
         [EnumMember(Value = "roblox")]
         #pragma warning disable CS1591
