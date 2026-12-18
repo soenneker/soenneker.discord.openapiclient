@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Discord.OpenApiClient.Models
 {
     /// <summary>
-    /// Composed type wrapper for classes <see cref="global::Soenneker.Discord.OpenApiClient.Models.ActionRowComponentResponse"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.FileComponentResponse"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.MediaGalleryComponentResponse"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.SectionComponentResponse"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.SeparatorComponentResponse"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.TextDisplayComponentResponse"/>
+    /// Composed type wrapper for classes <see cref="global::Soenneker.Discord.OpenApiClient.Models.ActionRowComponentResponse"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.CollapsibleComponentResponse"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.FileComponentResponse"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.MediaGalleryComponentResponse"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.SectionComponentResponse"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.SeparatorComponentResponse"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.TextDisplayComponentResponse"/>
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class ContainerComponentResponseComponentsItem : IComposedTypeWrapper, IParsable
@@ -25,6 +25,14 @@ namespace Soenneker.Discord.OpenApiClient.Models
 #nullable restore
 #else
         public global::Soenneker.Discord.OpenApiClient.Models.ActionRowComponentResponse ActionRowComponentResponse { get; set; }
+#endif
+        /// <summary>Composed type representation for type <see cref="global::Soenneker.Discord.OpenApiClient.Models.CollapsibleComponentResponse"/></summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Discord.OpenApiClient.Models.CollapsibleComponentResponse? CollapsibleComponentResponse { get; set; }
+#nullable restore
+#else
+        public global::Soenneker.Discord.OpenApiClient.Models.CollapsibleComponentResponse CollapsibleComponentResponse { get; set; }
 #endif
         /// <summary>Composed type representation for type <see cref="global::Soenneker.Discord.OpenApiClient.Models.FileComponentResponse"/></summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -80,6 +88,10 @@ namespace Soenneker.Discord.OpenApiClient.Models
             {
                 
             }
+            else if("CollapsibleComponentResponse".Equals(mappingValue, StringComparison.OrdinalIgnoreCase))
+            {
+                
+            }
             else if("FileComponentResponse".Equals(mappingValue, StringComparison.OrdinalIgnoreCase))
             {
                 
@@ -102,13 +114,14 @@ namespace Soenneker.Discord.OpenApiClient.Models
             }
             
             var unionPayload = parseNode.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue);
-            var unionBranchMatches = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? new bool?[] { global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema38(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema2653(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema4266(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema5962(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema5985(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema6343(unionPayload) } : null;
+            var unionBranchMatches = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? new bool?[] { global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema39(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema1843(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema2693(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema4307(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema6049(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema6073(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema6431(unionPayload) } : null;
             bool? matchesUnionBranch0 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![0] : (bool?)false;
             bool? matchesUnionBranch1 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![1] : (bool?)false;
             bool? matchesUnionBranch2 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![2] : (bool?)false;
             bool? matchesUnionBranch3 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![3] : (bool?)false;
             bool? matchesUnionBranch4 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![4] : (bool?)false;
             bool? matchesUnionBranch5 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![5] : (bool?)false;
+            bool? matchesUnionBranch6 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![6] : (bool?)false;
             int matchingUnionBranches = 0;
             if (matchesUnionBranch0 != false) matchingUnionBranches++;
             if (matchesUnionBranch1 != false) matchingUnionBranches++;
@@ -116,14 +129,16 @@ namespace Soenneker.Discord.OpenApiClient.Models
             if (matchesUnionBranch3 != false) matchingUnionBranches++;
             if (matchesUnionBranch4 != false) matchingUnionBranches++;
             if (matchesUnionBranch5 != false) matchingUnionBranches++;
-            bool noSelectedUnionBranch = result.ActionRowComponentResponse == null && result.FileComponentResponse == null && result.MediaGalleryComponentResponse == null && result.SectionComponentResponse == null && result.SeparatorComponentResponse == null && result.TextDisplayComponentResponse == null;
+            if (matchesUnionBranch6 != false) matchingUnionBranches++;
+            bool noSelectedUnionBranch = result.ActionRowComponentResponse == null && result.CollapsibleComponentResponse == null && result.FileComponentResponse == null && result.MediaGalleryComponentResponse == null && result.SectionComponentResponse == null && result.SeparatorComponentResponse == null && result.TextDisplayComponentResponse == null;
             if (noSelectedUnionBranch && matchesUnionBranch0 == true && matchingUnionBranches == 1) result.ActionRowComponentResponse = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.ActionRowComponentResponse(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch1 == true && matchingUnionBranches == 1) result.FileComponentResponse = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.FileComponentResponse(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch2 == true && matchingUnionBranches == 1) result.MediaGalleryComponentResponse = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.MediaGalleryComponentResponse(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch3 == true && matchingUnionBranches == 1) result.SectionComponentResponse = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.SectionComponentResponse(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch4 == true && matchingUnionBranches == 1) result.SeparatorComponentResponse = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.SeparatorComponentResponse(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch5 == true && matchingUnionBranches == 1) result.TextDisplayComponentResponse = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.TextDisplayComponentResponse(), parseNode);
-            if (result.ActionRowComponentResponse == null && result.FileComponentResponse == null && result.MediaGalleryComponentResponse == null && result.SectionComponentResponse == null && result.SeparatorComponentResponse == null && result.TextDisplayComponentResponse == null) result.UnrecognizedValue = unionPayload;
+            if (noSelectedUnionBranch && matchesUnionBranch1 == true && matchingUnionBranches == 1) result.CollapsibleComponentResponse = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.CollapsibleComponentResponse(), parseNode);
+            if (noSelectedUnionBranch && matchesUnionBranch2 == true && matchingUnionBranches == 1) result.FileComponentResponse = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.FileComponentResponse(), parseNode);
+            if (noSelectedUnionBranch && matchesUnionBranch3 == true && matchingUnionBranches == 1) result.MediaGalleryComponentResponse = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.MediaGalleryComponentResponse(), parseNode);
+            if (noSelectedUnionBranch && matchesUnionBranch4 == true && matchingUnionBranches == 1) result.SectionComponentResponse = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.SectionComponentResponse(), parseNode);
+            if (noSelectedUnionBranch && matchesUnionBranch5 == true && matchingUnionBranches == 1) result.SeparatorComponentResponse = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.SeparatorComponentResponse(), parseNode);
+            if (noSelectedUnionBranch && matchesUnionBranch6 == true && matchingUnionBranches == 1) result.TextDisplayComponentResponse = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.TextDisplayComponentResponse(), parseNode);
+            if (result.ActionRowComponentResponse == null && result.CollapsibleComponentResponse == null && result.FileComponentResponse == null && result.MediaGalleryComponentResponse == null && result.SectionComponentResponse == null && result.SeparatorComponentResponse == null && result.TextDisplayComponentResponse == null) result.UnrecognizedValue = unionPayload;
 return result;
         }
         /// <summary>
@@ -137,6 +152,10 @@ return result;
             if(ActionRowComponentResponse != null)
             {
                 return ActionRowComponentResponse.GetFieldDeserializers();
+            }
+            else if(CollapsibleComponentResponse != null)
+            {
+                return CollapsibleComponentResponse.GetFieldDeserializers();
             }
             else if(FileComponentResponse != null)
             {
@@ -167,15 +186,17 @@ return result;
         public virtual void Serialize(ISerializationWriter writer)
         {
             if (global::System.Object.ReferenceEquals(writer, null)) throw new global::System.ArgumentNullException(nameof(writer));
-            if (ActionRowComponentResponse == null && FileComponentResponse == null && MediaGalleryComponentResponse == null && SectionComponentResponse == null && SeparatorComponentResponse == null && TextDisplayComponentResponse == null) { if (UnrecognizedValue is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject rawObject) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData, rawObject)); else if (UnrecognizedValue != null) writer.WriteObjectValue(null, UnrecognizedValue); else if (AdditionalData.Count > 0) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData)); else writer.WriteNullValue(null); return; }
+            if (ActionRowComponentResponse == null && CollapsibleComponentResponse == null && FileComponentResponse == null && MediaGalleryComponentResponse == null && SectionComponentResponse == null && SeparatorComponentResponse == null && TextDisplayComponentResponse == null) { if (UnrecognizedValue is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject rawObject) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData, rawObject)); else if (UnrecognizedValue != null) writer.WriteObjectValue(null, UnrecognizedValue); else if (AdditionalData.Count > 0) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData)); else writer.WriteNullValue(null); return; }
             int selectedUnionBranches = 0;
             if (ActionRowComponentResponse != null) selectedUnionBranches++;
+            if (CollapsibleComponentResponse != null) selectedUnionBranches++;
             if (FileComponentResponse != null) selectedUnionBranches++;
             if (MediaGalleryComponentResponse != null) selectedUnionBranches++;
             if (SectionComponentResponse != null) selectedUnionBranches++;
             if (SeparatorComponentResponse != null) selectedUnionBranches++;
             if (TextDisplayComponentResponse != null) selectedUnionBranches++;
             if (ActionRowComponentResponse != null && selectedUnionBranches == 1) { if (ActionRowComponentResponse is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, ActionRowComponentResponse); return; }
+            if (CollapsibleComponentResponse != null && selectedUnionBranches == 1) { if (CollapsibleComponentResponse is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, CollapsibleComponentResponse); return; }
             if (FileComponentResponse != null && selectedUnionBranches == 1) { if (FileComponentResponse is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, FileComponentResponse); return; }
             if (MediaGalleryComponentResponse != null && selectedUnionBranches == 1) { if (MediaGalleryComponentResponse is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, MediaGalleryComponentResponse); return; }
             if (SectionComponentResponse != null && selectedUnionBranches == 1) { if (SectionComponentResponse is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, SectionComponentResponse); return; }
@@ -187,6 +208,11 @@ return result;
             {
                 if (ActionRowComponentResponse is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder unionData) foreach (var entry in AdditionalData) unionData.AdditionalData[entry.Key] = entry.Value;
                 writer.WriteObjectValue<global::Soenneker.Discord.OpenApiClient.Models.ActionRowComponentResponse>(null, ActionRowComponentResponse);
+            }
+            else if(CollapsibleComponentResponse != null)
+            {
+                if (CollapsibleComponentResponse is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder unionData) foreach (var entry in AdditionalData) unionData.AdditionalData[entry.Key] = entry.Value;
+                writer.WriteObjectValue<global::Soenneker.Discord.OpenApiClient.Models.CollapsibleComponentResponse>(null, CollapsibleComponentResponse);
             }
             else if(FileComponentResponse != null)
             {

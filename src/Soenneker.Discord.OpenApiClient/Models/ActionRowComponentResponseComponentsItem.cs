@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Discord.OpenApiClient.Models
 {
     /// <summary>
-    /// Composed type wrapper for classes <see cref="global::Soenneker.Discord.OpenApiClient.Models.ButtonComponentResponse"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.ChannelSelectComponentResponse"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.MentionableSelectComponentResponse"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.RoleSelectComponentResponse"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.StringSelectComponentResponse"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.TextInputComponentResponse"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.UserSelectComponentResponse"/>
+    /// Composed type wrapper for classes <see cref="global::Soenneker.Discord.OpenApiClient.Models.ButtonComponentResponse"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.ChannelSelectComponentResponse"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.MentionableSelectComponentResponse"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.OverflowMenuComponentResponse"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.RoleSelectComponentResponse"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.StringSelectComponentResponse"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.TextInputComponentResponse"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.UserSelectComponentResponse"/>
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class ActionRowComponentResponseComponentsItem : IComposedTypeWrapper, IParsable
@@ -41,6 +41,14 @@ namespace Soenneker.Discord.OpenApiClient.Models
 #nullable restore
 #else
         public global::Soenneker.Discord.OpenApiClient.Models.MentionableSelectComponentResponse MentionableSelectComponentResponse { get; set; }
+#endif
+        /// <summary>Composed type representation for type <see cref="global::Soenneker.Discord.OpenApiClient.Models.OverflowMenuComponentResponse"/></summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Discord.OpenApiClient.Models.OverflowMenuComponentResponse? OverflowMenuComponentResponse { get; set; }
+#nullable restore
+#else
+        public global::Soenneker.Discord.OpenApiClient.Models.OverflowMenuComponentResponse OverflowMenuComponentResponse { get; set; }
 #endif
         /// <summary>Composed type representation for type <see cref="global::Soenneker.Discord.OpenApiClient.Models.RoleSelectComponentResponse"/></summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -96,6 +104,10 @@ namespace Soenneker.Discord.OpenApiClient.Models
             {
                 
             }
+            else if("OverflowMenuComponentResponse".Equals(mappingValue, StringComparison.OrdinalIgnoreCase))
+            {
+                
+            }
             else if("RoleSelectComponentResponse".Equals(mappingValue, StringComparison.OrdinalIgnoreCase))
             {
                 
@@ -114,7 +126,7 @@ namespace Soenneker.Discord.OpenApiClient.Models
             }
             
             var unionPayload = parseNode.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue);
-            var unionBranchMatches = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? new bool?[] { global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema1607(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema1727(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema4393(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema5797(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema6224(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema6364(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema7024(unionPayload) } : null;
+            var unionBranchMatches = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? new bool?[] { global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema1611(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema1731(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema4434(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema5307(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema5883(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema6312(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema6452(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema7137(unionPayload) } : null;
             bool? matchesUnionBranch0 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![0] : (bool?)false;
             bool? matchesUnionBranch1 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![1] : (bool?)false;
             bool? matchesUnionBranch2 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![2] : (bool?)false;
@@ -122,6 +134,7 @@ namespace Soenneker.Discord.OpenApiClient.Models
             bool? matchesUnionBranch4 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![4] : (bool?)false;
             bool? matchesUnionBranch5 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![5] : (bool?)false;
             bool? matchesUnionBranch6 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![6] : (bool?)false;
+            bool? matchesUnionBranch7 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![7] : (bool?)false;
             int matchingUnionBranches = 0;
             if (matchesUnionBranch0 != false) matchingUnionBranches++;
             if (matchesUnionBranch1 != false) matchingUnionBranches++;
@@ -130,15 +143,17 @@ namespace Soenneker.Discord.OpenApiClient.Models
             if (matchesUnionBranch4 != false) matchingUnionBranches++;
             if (matchesUnionBranch5 != false) matchingUnionBranches++;
             if (matchesUnionBranch6 != false) matchingUnionBranches++;
-            bool noSelectedUnionBranch = result.ButtonComponentResponse == null && result.ChannelSelectComponentResponse == null && result.MentionableSelectComponentResponse == null && result.RoleSelectComponentResponse == null && result.StringSelectComponentResponse == null && result.TextInputComponentResponse == null && result.UserSelectComponentResponse == null;
+            if (matchesUnionBranch7 != false) matchingUnionBranches++;
+            bool noSelectedUnionBranch = result.ButtonComponentResponse == null && result.ChannelSelectComponentResponse == null && result.MentionableSelectComponentResponse == null && result.OverflowMenuComponentResponse == null && result.RoleSelectComponentResponse == null && result.StringSelectComponentResponse == null && result.TextInputComponentResponse == null && result.UserSelectComponentResponse == null;
             if (noSelectedUnionBranch && matchesUnionBranch0 == true && matchingUnionBranches == 1) result.ButtonComponentResponse = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.ButtonComponentResponse(), parseNode);
             if (noSelectedUnionBranch && matchesUnionBranch1 == true && matchingUnionBranches == 1) result.ChannelSelectComponentResponse = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.ChannelSelectComponentResponse(), parseNode);
             if (noSelectedUnionBranch && matchesUnionBranch2 == true && matchingUnionBranches == 1) result.MentionableSelectComponentResponse = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.MentionableSelectComponentResponse(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch3 == true && matchingUnionBranches == 1) result.RoleSelectComponentResponse = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.RoleSelectComponentResponse(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch4 == true && matchingUnionBranches == 1) result.StringSelectComponentResponse = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.StringSelectComponentResponse(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch5 == true && matchingUnionBranches == 1) result.TextInputComponentResponse = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.TextInputComponentResponse(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch6 == true && matchingUnionBranches == 1) result.UserSelectComponentResponse = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.UserSelectComponentResponse(), parseNode);
-            if (result.ButtonComponentResponse == null && result.ChannelSelectComponentResponse == null && result.MentionableSelectComponentResponse == null && result.RoleSelectComponentResponse == null && result.StringSelectComponentResponse == null && result.TextInputComponentResponse == null && result.UserSelectComponentResponse == null) result.UnrecognizedValue = unionPayload;
+            if (noSelectedUnionBranch && matchesUnionBranch3 == true && matchingUnionBranches == 1) result.OverflowMenuComponentResponse = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.OverflowMenuComponentResponse(), parseNode);
+            if (noSelectedUnionBranch && matchesUnionBranch4 == true && matchingUnionBranches == 1) result.RoleSelectComponentResponse = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.RoleSelectComponentResponse(), parseNode);
+            if (noSelectedUnionBranch && matchesUnionBranch5 == true && matchingUnionBranches == 1) result.StringSelectComponentResponse = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.StringSelectComponentResponse(), parseNode);
+            if (noSelectedUnionBranch && matchesUnionBranch6 == true && matchingUnionBranches == 1) result.TextInputComponentResponse = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.TextInputComponentResponse(), parseNode);
+            if (noSelectedUnionBranch && matchesUnionBranch7 == true && matchingUnionBranches == 1) result.UserSelectComponentResponse = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.UserSelectComponentResponse(), parseNode);
+            if (result.ButtonComponentResponse == null && result.ChannelSelectComponentResponse == null && result.MentionableSelectComponentResponse == null && result.OverflowMenuComponentResponse == null && result.RoleSelectComponentResponse == null && result.StringSelectComponentResponse == null && result.TextInputComponentResponse == null && result.UserSelectComponentResponse == null) result.UnrecognizedValue = unionPayload;
 return result;
         }
         /// <summary>
@@ -160,6 +175,10 @@ return result;
             else if(MentionableSelectComponentResponse != null)
             {
                 return MentionableSelectComponentResponse.GetFieldDeserializers();
+            }
+            else if(OverflowMenuComponentResponse != null)
+            {
+                return OverflowMenuComponentResponse.GetFieldDeserializers();
             }
             else if(RoleSelectComponentResponse != null)
             {
@@ -186,11 +205,12 @@ return result;
         public virtual void Serialize(ISerializationWriter writer)
         {
             if (global::System.Object.ReferenceEquals(writer, null)) throw new global::System.ArgumentNullException(nameof(writer));
-            if (ButtonComponentResponse == null && ChannelSelectComponentResponse == null && MentionableSelectComponentResponse == null && RoleSelectComponentResponse == null && StringSelectComponentResponse == null && TextInputComponentResponse == null && UserSelectComponentResponse == null) { if (UnrecognizedValue is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject rawObject) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData, rawObject)); else if (UnrecognizedValue != null) writer.WriteObjectValue(null, UnrecognizedValue); else if (AdditionalData.Count > 0) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData)); else writer.WriteNullValue(null); return; }
+            if (ButtonComponentResponse == null && ChannelSelectComponentResponse == null && MentionableSelectComponentResponse == null && OverflowMenuComponentResponse == null && RoleSelectComponentResponse == null && StringSelectComponentResponse == null && TextInputComponentResponse == null && UserSelectComponentResponse == null) { if (UnrecognizedValue is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject rawObject) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData, rawObject)); else if (UnrecognizedValue != null) writer.WriteObjectValue(null, UnrecognizedValue); else if (AdditionalData.Count > 0) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData)); else writer.WriteNullValue(null); return; }
             int selectedUnionBranches = 0;
             if (ButtonComponentResponse != null) selectedUnionBranches++;
             if (ChannelSelectComponentResponse != null) selectedUnionBranches++;
             if (MentionableSelectComponentResponse != null) selectedUnionBranches++;
+            if (OverflowMenuComponentResponse != null) selectedUnionBranches++;
             if (RoleSelectComponentResponse != null) selectedUnionBranches++;
             if (StringSelectComponentResponse != null) selectedUnionBranches++;
             if (TextInputComponentResponse != null) selectedUnionBranches++;
@@ -198,6 +218,7 @@ return result;
             if (ButtonComponentResponse != null && selectedUnionBranches == 1) { if (ButtonComponentResponse is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, ButtonComponentResponse); return; }
             if (ChannelSelectComponentResponse != null && selectedUnionBranches == 1) { if (ChannelSelectComponentResponse is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, ChannelSelectComponentResponse); return; }
             if (MentionableSelectComponentResponse != null && selectedUnionBranches == 1) { if (MentionableSelectComponentResponse is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, MentionableSelectComponentResponse); return; }
+            if (OverflowMenuComponentResponse != null && selectedUnionBranches == 1) { if (OverflowMenuComponentResponse is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, OverflowMenuComponentResponse); return; }
             if (RoleSelectComponentResponse != null && selectedUnionBranches == 1) { if (RoleSelectComponentResponse is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, RoleSelectComponentResponse); return; }
             if (StringSelectComponentResponse != null && selectedUnionBranches == 1) { if (StringSelectComponentResponse is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, StringSelectComponentResponse); return; }
             if (TextInputComponentResponse != null && selectedUnionBranches == 1) { if (TextInputComponentResponse is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, TextInputComponentResponse); return; }
@@ -218,6 +239,11 @@ return result;
             {
                 if (MentionableSelectComponentResponse is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder unionData) foreach (var entry in AdditionalData) unionData.AdditionalData[entry.Key] = entry.Value;
                 writer.WriteObjectValue<global::Soenneker.Discord.OpenApiClient.Models.MentionableSelectComponentResponse>(null, MentionableSelectComponentResponse);
+            }
+            else if(OverflowMenuComponentResponse != null)
+            {
+                if (OverflowMenuComponentResponse is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder unionData) foreach (var entry in AdditionalData) unionData.AdditionalData[entry.Key] = entry.Value;
+                writer.WriteObjectValue<global::Soenneker.Discord.OpenApiClient.Models.OverflowMenuComponentResponse>(null, OverflowMenuComponentResponse);
             }
             else if(RoleSelectComponentResponse != null)
             {

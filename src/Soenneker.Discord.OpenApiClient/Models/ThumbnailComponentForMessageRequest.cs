@@ -23,6 +23,8 @@ namespace Soenneker.Discord.OpenApiClient.Models
             else if (parseNode.GetChildNode("id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
             if (parseNode.GetChildNode("media") is null) { _explicitNullValueMedia = default!; _explicitNullProperties?.Remove("media"); }
             else if (parseNode.GetChildNode("media") is { } nullNodeMedia && nullNodeMedia.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Media = null;
+            if (parseNode.GetChildNode("size") is null) { _explicitNullValueSize = default!; _explicitNullProperties?.Remove("size"); }
+            else if (parseNode.GetChildNode("size") is { } nullNodeSize && nullNodeSize.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Size = null;
             if (parseNode.GetChildNode("spoiler") is null) { _explicitNullValueSpoiler = default!; _explicitNullProperties?.Remove("spoiler"); }
             else if (parseNode.GetChildNode("spoiler") is { } nullNodeSpoiler && nullNodeSpoiler.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Spoiler = null;
             if (parseNode.GetChildNode("type") is null) { _explicitNullValueType = default!; _explicitNullProperties?.Remove("type"); }
@@ -54,6 +56,16 @@ namespace Soenneker.Discord.OpenApiClient.Models
         public global::Soenneker.Discord.OpenApiClient.Models.UnfurledMediaRequest Media { get => _explicitNullValueMedia; set { _explicitNullValueMedia = value; AdditionalData?.Remove("media"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("media"); else _explicitNullProperties?.Remove("media"); } }
         private global::Soenneker.Discord.OpenApiClient.Models.UnfurledMediaRequest _explicitNullValueMedia = default!;
 #endif
+        /// <summary>The size property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Discord.OpenApiClient.Models.ThumbnailComponentSizes? Size { get => _explicitNullValueSize; set { _explicitNullValueSize = value; AdditionalData?.Remove("size"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("size"); else _explicitNullProperties?.Remove("size"); } }
+        private global::Soenneker.Discord.OpenApiClient.Models.ThumbnailComponentSizes? _explicitNullValueSize = default!;
+#nullable restore
+#else
+        public global::Soenneker.Discord.OpenApiClient.Models.ThumbnailComponentSizes Size { get => _explicitNullValueSize; set { _explicitNullValueSize = value; AdditionalData?.Remove("size"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("size"); else _explicitNullProperties?.Remove("size"); } }
+        private global::Soenneker.Discord.OpenApiClient.Models.ThumbnailComponentSizes _explicitNullValueSize = default!;
+#endif
         /// <summary>The spoiler property</summary>
         public bool? Spoiler { get => _explicitNullValueSpoiler; set { _explicitNullValueSpoiler = value; AdditionalData?.Remove("spoiler"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("spoiler"); else _explicitNullProperties?.Remove("spoiler"); } }
         private bool? _explicitNullValueSpoiler = default!;
@@ -83,11 +95,12 @@ namespace Soenneker.Discord.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(5)
+            return new Dictionary<string, Action<IParseNode>>(6)
             {
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "id", n => { Id = n.GetIntValue(); } },
                 { "media", n => { Media = n.GetObjectValue<global::Soenneker.Discord.OpenApiClient.Models.UnfurledMediaRequest>(global::Soenneker.Discord.OpenApiClient.Models.UnfurledMediaRequest.CreateFromDiscriminatorValue); } },
+                { "size", n => { Size = n.GetObjectValue<global::Soenneker.Discord.OpenApiClient.Models.ThumbnailComponentSizes>(global::Soenneker.Discord.OpenApiClient.Models.ThumbnailComponentSizes.CreateFromDiscriminatorValue); } },
                 { "spoiler", n => { Spoiler = n.GetBoolValue(); } },
                 { "type", n => { Type = n.GetIntValue(); } },
             };
@@ -102,6 +115,7 @@ namespace Soenneker.Discord.OpenApiClient.Models
             writer.WriteStringValue("description", Description);
             writer.WriteIntValue("id", Id);
             writer.WriteObjectValue<global::Soenneker.Discord.OpenApiClient.Models.UnfurledMediaRequest>("media", Media);
+            writer.WriteObjectValue<global::Soenneker.Discord.OpenApiClient.Models.ThumbnailComponentSizes>("size", Size);
             writer.WriteBoolValue("spoiler", Spoiler);
             writer.WriteIntValue("type", Type);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);

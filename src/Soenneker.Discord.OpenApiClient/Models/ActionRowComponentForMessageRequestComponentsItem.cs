@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Discord.OpenApiClient.Models
 {
     /// <summary>
-    /// Composed type wrapper for classes <see cref="global::Soenneker.Discord.OpenApiClient.Models.ButtonComponentForMessageRequest"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.ChannelSelectComponentForMessageRequest"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.MentionableSelectComponentForMessageRequest"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.RoleSelectComponentForMessageRequest"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.StringSelectComponentForMessageRequest"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.UserSelectComponentForMessageRequest"/>
+    /// Composed type wrapper for classes <see cref="global::Soenneker.Discord.OpenApiClient.Models.ButtonComponentForMessageRequest"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.ChannelSelectComponentForMessageRequest"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.MentionableSelectComponentForMessageRequest"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.OverflowMenuComponentForMessageRequest"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.RoleSelectComponentForMessageRequest"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.StringSelectComponentForMessageRequest"/>, <see cref="global::Soenneker.Discord.OpenApiClient.Models.UserSelectComponentForMessageRequest"/>
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class ActionRowComponentForMessageRequestComponentsItem : IComposedTypeWrapper, IParsable
@@ -41,6 +41,14 @@ namespace Soenneker.Discord.OpenApiClient.Models
 #nullable restore
 #else
         public global::Soenneker.Discord.OpenApiClient.Models.MentionableSelectComponentForMessageRequest MentionableSelectComponentForMessageRequest { get; set; }
+#endif
+        /// <summary>Composed type representation for type <see cref="global::Soenneker.Discord.OpenApiClient.Models.OverflowMenuComponentForMessageRequest"/></summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Discord.OpenApiClient.Models.OverflowMenuComponentForMessageRequest? OverflowMenuComponentForMessageRequest { get; set; }
+#nullable restore
+#else
+        public global::Soenneker.Discord.OpenApiClient.Models.OverflowMenuComponentForMessageRequest OverflowMenuComponentForMessageRequest { get; set; }
 #endif
         /// <summary>Composed type representation for type <see cref="global::Soenneker.Discord.OpenApiClient.Models.RoleSelectComponentForMessageRequest"/></summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -88,6 +96,10 @@ namespace Soenneker.Discord.OpenApiClient.Models
             {
                 
             }
+            else if("OverflowMenuComponentForMessageRequest".Equals(mappingValue, StringComparison.OrdinalIgnoreCase))
+            {
+                
+            }
             else if("RoleSelectComponentForMessageRequest".Equals(mappingValue, StringComparison.OrdinalIgnoreCase))
             {
                 
@@ -102,13 +114,14 @@ namespace Soenneker.Discord.OpenApiClient.Models
             }
             
             var unionPayload = parseNode.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue);
-            var unionBranchMatches = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? new bool?[] { global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema1587(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema1695(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema4343(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema5769(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema6196(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema6996(unionPayload) } : null;
+            var unionBranchMatches = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? new bool?[] { global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema1591(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema1699(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema4384(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema5299(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema5855(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema6284(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema7109(unionPayload) } : null;
             bool? matchesUnionBranch0 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![0] : (bool?)false;
             bool? matchesUnionBranch1 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![1] : (bool?)false;
             bool? matchesUnionBranch2 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![2] : (bool?)false;
             bool? matchesUnionBranch3 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![3] : (bool?)false;
             bool? matchesUnionBranch4 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![4] : (bool?)false;
             bool? matchesUnionBranch5 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![5] : (bool?)false;
+            bool? matchesUnionBranch6 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![6] : (bool?)false;
             int matchingUnionBranches = 0;
             if (matchesUnionBranch0 != false) matchingUnionBranches++;
             if (matchesUnionBranch1 != false) matchingUnionBranches++;
@@ -116,14 +129,16 @@ namespace Soenneker.Discord.OpenApiClient.Models
             if (matchesUnionBranch3 != false) matchingUnionBranches++;
             if (matchesUnionBranch4 != false) matchingUnionBranches++;
             if (matchesUnionBranch5 != false) matchingUnionBranches++;
-            bool noSelectedUnionBranch = result.ButtonComponentForMessageRequest == null && result.ChannelSelectComponentForMessageRequest == null && result.MentionableSelectComponentForMessageRequest == null && result.RoleSelectComponentForMessageRequest == null && result.StringSelectComponentForMessageRequest == null && result.UserSelectComponentForMessageRequest == null;
+            if (matchesUnionBranch6 != false) matchingUnionBranches++;
+            bool noSelectedUnionBranch = result.ButtonComponentForMessageRequest == null && result.ChannelSelectComponentForMessageRequest == null && result.MentionableSelectComponentForMessageRequest == null && result.OverflowMenuComponentForMessageRequest == null && result.RoleSelectComponentForMessageRequest == null && result.StringSelectComponentForMessageRequest == null && result.UserSelectComponentForMessageRequest == null;
             if (noSelectedUnionBranch && matchesUnionBranch0 == true && matchingUnionBranches == 1) result.ButtonComponentForMessageRequest = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.ButtonComponentForMessageRequest(), parseNode);
             if (noSelectedUnionBranch && matchesUnionBranch1 == true && matchingUnionBranches == 1) result.ChannelSelectComponentForMessageRequest = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.ChannelSelectComponentForMessageRequest(), parseNode);
             if (noSelectedUnionBranch && matchesUnionBranch2 == true && matchingUnionBranches == 1) result.MentionableSelectComponentForMessageRequest = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.MentionableSelectComponentForMessageRequest(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch3 == true && matchingUnionBranches == 1) result.RoleSelectComponentForMessageRequest = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.RoleSelectComponentForMessageRequest(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch4 == true && matchingUnionBranches == 1) result.StringSelectComponentForMessageRequest = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.StringSelectComponentForMessageRequest(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch5 == true && matchingUnionBranches == 1) result.UserSelectComponentForMessageRequest = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.UserSelectComponentForMessageRequest(), parseNode);
-            if (result.ButtonComponentForMessageRequest == null && result.ChannelSelectComponentForMessageRequest == null && result.MentionableSelectComponentForMessageRequest == null && result.RoleSelectComponentForMessageRequest == null && result.StringSelectComponentForMessageRequest == null && result.UserSelectComponentForMessageRequest == null) result.UnrecognizedValue = unionPayload;
+            if (noSelectedUnionBranch && matchesUnionBranch3 == true && matchingUnionBranches == 1) result.OverflowMenuComponentForMessageRequest = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.OverflowMenuComponentForMessageRequest(), parseNode);
+            if (noSelectedUnionBranch && matchesUnionBranch4 == true && matchingUnionBranches == 1) result.RoleSelectComponentForMessageRequest = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.RoleSelectComponentForMessageRequest(), parseNode);
+            if (noSelectedUnionBranch && matchesUnionBranch5 == true && matchingUnionBranches == 1) result.StringSelectComponentForMessageRequest = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.StringSelectComponentForMessageRequest(), parseNode);
+            if (noSelectedUnionBranch && matchesUnionBranch6 == true && matchingUnionBranches == 1) result.UserSelectComponentForMessageRequest = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Discord.OpenApiClient.Models.UserSelectComponentForMessageRequest(), parseNode);
+            if (result.ButtonComponentForMessageRequest == null && result.ChannelSelectComponentForMessageRequest == null && result.MentionableSelectComponentForMessageRequest == null && result.OverflowMenuComponentForMessageRequest == null && result.RoleSelectComponentForMessageRequest == null && result.StringSelectComponentForMessageRequest == null && result.UserSelectComponentForMessageRequest == null) result.UnrecognizedValue = unionPayload;
 return result;
         }
         /// <summary>
@@ -146,6 +161,10 @@ return result;
             {
                 return MentionableSelectComponentForMessageRequest.GetFieldDeserializers();
             }
+            else if(OverflowMenuComponentForMessageRequest != null)
+            {
+                return OverflowMenuComponentForMessageRequest.GetFieldDeserializers();
+            }
             else if(RoleSelectComponentForMessageRequest != null)
             {
                 return RoleSelectComponentForMessageRequest.GetFieldDeserializers();
@@ -167,17 +186,19 @@ return result;
         public virtual void Serialize(ISerializationWriter writer)
         {
             if (global::System.Object.ReferenceEquals(writer, null)) throw new global::System.ArgumentNullException(nameof(writer));
-            if (ButtonComponentForMessageRequest == null && ChannelSelectComponentForMessageRequest == null && MentionableSelectComponentForMessageRequest == null && RoleSelectComponentForMessageRequest == null && StringSelectComponentForMessageRequest == null && UserSelectComponentForMessageRequest == null) { if (UnrecognizedValue is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject rawObject) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData, rawObject)); else if (UnrecognizedValue != null) writer.WriteObjectValue(null, UnrecognizedValue); else if (AdditionalData.Count > 0) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData)); else writer.WriteNullValue(null); return; }
+            if (ButtonComponentForMessageRequest == null && ChannelSelectComponentForMessageRequest == null && MentionableSelectComponentForMessageRequest == null && OverflowMenuComponentForMessageRequest == null && RoleSelectComponentForMessageRequest == null && StringSelectComponentForMessageRequest == null && UserSelectComponentForMessageRequest == null) { if (UnrecognizedValue is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject rawObject) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData, rawObject)); else if (UnrecognizedValue != null) writer.WriteObjectValue(null, UnrecognizedValue); else if (AdditionalData.Count > 0) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData)); else writer.WriteNullValue(null); return; }
             int selectedUnionBranches = 0;
             if (ButtonComponentForMessageRequest != null) selectedUnionBranches++;
             if (ChannelSelectComponentForMessageRequest != null) selectedUnionBranches++;
             if (MentionableSelectComponentForMessageRequest != null) selectedUnionBranches++;
+            if (OverflowMenuComponentForMessageRequest != null) selectedUnionBranches++;
             if (RoleSelectComponentForMessageRequest != null) selectedUnionBranches++;
             if (StringSelectComponentForMessageRequest != null) selectedUnionBranches++;
             if (UserSelectComponentForMessageRequest != null) selectedUnionBranches++;
             if (ButtonComponentForMessageRequest != null && selectedUnionBranches == 1) { if (ButtonComponentForMessageRequest is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, ButtonComponentForMessageRequest); return; }
             if (ChannelSelectComponentForMessageRequest != null && selectedUnionBranches == 1) { if (ChannelSelectComponentForMessageRequest is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, ChannelSelectComponentForMessageRequest); return; }
             if (MentionableSelectComponentForMessageRequest != null && selectedUnionBranches == 1) { if (MentionableSelectComponentForMessageRequest is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, MentionableSelectComponentForMessageRequest); return; }
+            if (OverflowMenuComponentForMessageRequest != null && selectedUnionBranches == 1) { if (OverflowMenuComponentForMessageRequest is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, OverflowMenuComponentForMessageRequest); return; }
             if (RoleSelectComponentForMessageRequest != null && selectedUnionBranches == 1) { if (RoleSelectComponentForMessageRequest is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, RoleSelectComponentForMessageRequest); return; }
             if (StringSelectComponentForMessageRequest != null && selectedUnionBranches == 1) { if (StringSelectComponentForMessageRequest is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, StringSelectComponentForMessageRequest); return; }
             if (UserSelectComponentForMessageRequest != null && selectedUnionBranches == 1) { if (UserSelectComponentForMessageRequest is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, UserSelectComponentForMessageRequest); return; }
@@ -197,6 +218,11 @@ return result;
             {
                 if (MentionableSelectComponentForMessageRequest is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder unionData) foreach (var entry in AdditionalData) unionData.AdditionalData[entry.Key] = entry.Value;
                 writer.WriteObjectValue<global::Soenneker.Discord.OpenApiClient.Models.MentionableSelectComponentForMessageRequest>(null, MentionableSelectComponentForMessageRequest);
+            }
+            else if(OverflowMenuComponentForMessageRequest != null)
+            {
+                if (OverflowMenuComponentForMessageRequest is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder unionData) foreach (var entry in AdditionalData) unionData.AdditionalData[entry.Key] = entry.Value;
+                writer.WriteObjectValue<global::Soenneker.Discord.OpenApiClient.Models.OverflowMenuComponentForMessageRequest>(null, OverflowMenuComponentForMessageRequest);
             }
             else if(RoleSelectComponentForMessageRequest != null)
             {
