@@ -91,8 +91,6 @@ namespace Soenneker.Discord.OpenApiClient.Models
             else if (parseNode.GetChildNode("type") is { } nullNodeType && nullNodeType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Type = null;
             if (parseNode.GetChildNode("verify_key") is null) { _explicitNullValueVerifyKey = default!; _explicitNullProperties?.Remove("verify_key"); }
             else if (parseNode.GetChildNode("verify_key") is { } nullNodeVerifyKey && nullNodeVerifyKey.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) VerifyKey = null;
-            if (parseNode.GetChildNode("vibegrations_project_id") is null) { _explicitNullValueVibegrationsProjectId = default!; _explicitNullProperties?.Remove("vibegrations_project_id"); }
-            else if (parseNode.GetChildNode("vibegrations_project_id") is { } nullNodeVibegrationsProjectId && nullNodeVibegrationsProjectId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) VibegrationsProjectId = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
@@ -404,16 +402,6 @@ namespace Soenneker.Discord.OpenApiClient.Models
         public string VerifyKey { get => _explicitNullValueVerifyKey; set { _explicitNullValueVerifyKey = value; AdditionalData?.Remove("verify_key"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("verify_key"); else _explicitNullProperties?.Remove("verify_key"); } }
         private string _explicitNullValueVerifyKey = default!;
 #endif
-        /// <summary>The vibegrations_project_id property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public string? VibegrationsProjectId { get => _explicitNullValueVibegrationsProjectId; set { _explicitNullValueVibegrationsProjectId = value; AdditionalData?.Remove("vibegrations_project_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("vibegrations_project_id"); else _explicitNullProperties?.Remove("vibegrations_project_id"); } }
-        private string? _explicitNullValueVibegrationsProjectId = default!;
-#nullable restore
-#else
-        public string VibegrationsProjectId { get => _explicitNullValueVibegrationsProjectId; set { _explicitNullValueVibegrationsProjectId = value; AdditionalData?.Remove("vibegrations_project_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("vibegrations_project_id"); else _explicitNullProperties?.Remove("vibegrations_project_id"); } }
-        private string _explicitNullValueVibegrationsProjectId = default!;
-#endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Discord.OpenApiClient.Models.PrivateApplicationResponse"/> and sets the default values.
         /// </summary>
@@ -437,7 +425,7 @@ namespace Soenneker.Discord.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(38)
+            return new Dictionary<string, Action<IParseNode>>(37)
             {
                 { "approximate_guild_count", n => { ApproximateGuildCount = n.GetIntValue(); } },
                 { "approximate_user_authorization_count", n => { ApproximateUserAuthorizationCount = n.GetIntValue(); } },
@@ -476,7 +464,6 @@ namespace Soenneker.Discord.OpenApiClient.Models
                 { "terms_of_service_url", n => { TermsOfServiceUrl = n.GetStringValue(); } },
                 { "type", n => { Type = n.GetObjectValue<global::Soenneker.Discord.OpenApiClient.Models.ApplicationTypes>(global::Soenneker.Discord.OpenApiClient.Models.ApplicationTypes.CreateFromDiscriminatorValue); } },
                 { "verify_key", n => { VerifyKey = n.GetStringValue(); } },
-                { "vibegrations_project_id", n => { VibegrationsProjectId = n.GetStringValue(); } },
             };
         }
         /// <summary>
@@ -523,7 +510,6 @@ namespace Soenneker.Discord.OpenApiClient.Models
             writer.WriteStringValue("terms_of_service_url", TermsOfServiceUrl);
             writer.WriteObjectValue<global::Soenneker.Discord.OpenApiClient.Models.ApplicationTypes>("type", Type);
             writer.WriteStringValue("verify_key", VerifyKey);
-            writer.WriteStringValue("vibegrations_project_id", VibegrationsProjectId);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

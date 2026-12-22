@@ -18870,21 +18870,16 @@
           "flags_new": {
             "type": "string"
           },
-          "bot": {
-            "$ref": "#/components/schemas/UserResponse"
-          },
-          "slug": {
-            "type": "string"
-          },
           "conjure_project_id": {
             "pattern": "^(0|[1-9][0-9]*)$",
             "type": "string",
             "x-client-original-format": "snowflake"
           },
-          "vibegrations_project_id": {
-            "pattern": "^(0|[1-9][0-9]*)$",
-            "type": "string",
-            "x-client-original-format": "snowflake"
+          "bot": {
+            "$ref": "#/components/schemas/UserResponse"
+          },
+          "slug": {
+            "type": "string"
           },
           "guild_id": {
             "pattern": "^(0|[1-9][0-9]*)$",
@@ -19918,6 +19913,11 @@
           },
           "flags_new": {
             "type": "string"
+          },
+          "conjure_project_id": {
+            "pattern": "^(0|[1-9][0-9]*)$",
+            "type": "string",
+            "x-client-original-format": "snowflake"
           },
           "bot": {
             "$ref": "#/components/schemas/UserResponse"
@@ -26240,6 +26240,11 @@
           "flags_new": {
             "type": "string"
           },
+          "conjure_project_id": {
+            "pattern": "^(0|[1-9][0-9]*)$",
+            "type": "string",
+            "x-client-original-format": "snowflake"
+          },
           "bot": {
             "$ref": "#/components/schemas/UserResponse"
           }
@@ -26499,21 +26504,16 @@
           "flags_new": {
             "type": "string"
           },
-          "bot": {
-            "$ref": "#/components/schemas/UserResponse"
-          },
-          "slug": {
-            "type": "string"
-          },
           "conjure_project_id": {
             "pattern": "^(0|[1-9][0-9]*)$",
             "type": "string",
             "x-client-original-format": "snowflake"
           },
-          "vibegrations_project_id": {
-            "pattern": "^(0|[1-9][0-9]*)$",
-            "type": "string",
-            "x-client-original-format": "snowflake"
+          "bot": {
+            "$ref": "#/components/schemas/UserResponse"
+          },
+          "slug": {
+            "type": "string"
           },
           "guild_id": {
             "pattern": "^(0|[1-9][0-9]*)$",
@@ -30443,21 +30443,16 @@
           "flags_new": {
             "type": "string"
           },
-          "bot": {
-            "$ref": "#/components/schemas/UserResponse"
-          },
-          "slug": {
-            "type": "string"
-          },
           "conjure_project_id": {
             "pattern": "^(0|[1-9][0-9]*)$",
             "type": "string",
             "x-client-original-format": "snowflake"
           },
-          "vibegrations_project_id": {
-            "pattern": "^(0|[1-9][0-9]*)$",
-            "type": "string",
-            "x-client-original-format": "snowflake"
+          "bot": {
+            "$ref": "#/components/schemas/UserResponse"
+          },
+          "slug": {
+            "type": "string"
           },
           "guild_id": {
             "pattern": "^(0|[1-9][0-9]*)$",

@@ -19,6 +19,8 @@ namespace Soenneker.Discord.OpenApiClient.Models
         {
             if (parseNode.GetChildNode("bot") is null) { _explicitNullValueBot = default!; _explicitNullProperties?.Remove("bot"); }
             else if (parseNode.GetChildNode("bot") is { } nullNodeBot && nullNodeBot.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Bot = null;
+            if (parseNode.GetChildNode("conjure_project_id") is null) { _explicitNullValueConjureProjectId = default!; _explicitNullProperties?.Remove("conjure_project_id"); }
+            else if (parseNode.GetChildNode("conjure_project_id") is { } nullNodeConjureProjectId && nullNodeConjureProjectId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ConjureProjectId = null;
             if (parseNode.GetChildNode("cover_image") is null) { _explicitNullValueCoverImage = default!; _explicitNullProperties?.Remove("cover_image"); }
             else if (parseNode.GetChildNode("cover_image") is { } nullNodeCoverImage && nullNodeCoverImage.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CoverImage = null;
             if (parseNode.GetChildNode("description") is null) { _explicitNullValueDescription = default!; _explicitNullProperties?.Remove("description"); }
@@ -50,6 +52,16 @@ namespace Soenneker.Discord.OpenApiClient.Models
 #else
         public global::Soenneker.Discord.OpenApiClient.Models.UserResponse Bot { get => _explicitNullValueBot; set { _explicitNullValueBot = value; AdditionalData?.Remove("bot"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("bot"); else _explicitNullProperties?.Remove("bot"); } }
         private global::Soenneker.Discord.OpenApiClient.Models.UserResponse _explicitNullValueBot = default!;
+#endif
+        /// <summary>The conjure_project_id property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? ConjureProjectId { get => _explicitNullValueConjureProjectId; set { _explicitNullValueConjureProjectId = value; AdditionalData?.Remove("conjure_project_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("conjure_project_id"); else _explicitNullProperties?.Remove("conjure_project_id"); } }
+        private string? _explicitNullValueConjureProjectId = default!;
+#nullable restore
+#else
+        public string ConjureProjectId { get => _explicitNullValueConjureProjectId; set { _explicitNullValueConjureProjectId = value; AdditionalData?.Remove("conjure_project_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("conjure_project_id"); else _explicitNullProperties?.Remove("conjure_project_id"); } }
+        private string _explicitNullValueConjureProjectId = default!;
 #endif
         /// <summary>The cover_image property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -157,9 +169,10 @@ namespace Soenneker.Discord.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(10)
+            return new Dictionary<string, Action<IParseNode>>(11)
             {
                 { "bot", n => { Bot = n.GetObjectValue<global::Soenneker.Discord.OpenApiClient.Models.UserResponse>(global::Soenneker.Discord.OpenApiClient.Models.UserResponse.CreateFromDiscriminatorValue); } },
+                { "conjure_project_id", n => { ConjureProjectId = n.GetStringValue(); } },
                 { "cover_image", n => { CoverImage = n.GetStringValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "flags", n => { Flags = n.GetIntValue(); } },
@@ -179,6 +192,7 @@ namespace Soenneker.Discord.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteObjectValue<global::Soenneker.Discord.OpenApiClient.Models.UserResponse>("bot", Bot);
+            writer.WriteStringValue("conjure_project_id", ConjureProjectId);
             writer.WriteStringValue("cover_image", CoverImage);
             writer.WriteStringValue("description", Description);
             writer.WriteIntValue("flags", Flags);
